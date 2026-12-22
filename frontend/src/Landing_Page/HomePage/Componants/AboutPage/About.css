@@ -1,0 +1,19 @@
+.about {
+  background-color: rgb(228, 225, 220);
+}
+
+.about-myself {
+  border-bottom: 1px black solid;
+  padding: 13%;
+  text-align: center;
+}
+
+.my-quote {
+  font-size: x-large;
+  font-weight: 600;
+  color: #6d3f44;
+}
+.my-discription {
+  font-size: large;
+  font-weight: 400;
+}
